@@ -1,0 +1,8 @@
+{
+  "appId": "app.voxlab.studio",
+  "appName": "VoxLab",
+  "webDir": "public",
+  "android": {
+    "allowMixedContent": false
+  }
+}
