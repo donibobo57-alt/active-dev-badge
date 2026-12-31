@@ -1,34 +1,34 @@
 # VoxLab — Animation Audio Studio
 
-Application web responsive dédiée au travail audio et aux dialogues de vidéos animées.
+VoxLab est une application Android en préparation, pensée d'abord pour les vidéos animées (anime, dessins animés et animation).
 
-## Aperçu v0.1
-- Interface sombre responsive, mobile et ordinateur.
-- Prévisualisation vidéo locale dans le navigateur.
-- Sélecteur de pays au premier lancement avec 50 pays.
-- 50 langues proposées comme langues cibles de traduction.
-- Gestion manuelle des personnages et couleurs.
-- Zone de transcription et choix de langues.
-- Présentation des pistes musique, effets sonores et dialogues.
-- Serveur Express et route /api/health.
+## Version actuelle
+- Interface mobile responsive.
+- Prévisualisation locale d'une vidéo importée.
+- Profils de personnages manuels et zone de transcription éditable.
+- Choix de pays et de langues cibles dans l'interface.
+- Première intégration Android avec Capacitor.
+- Génération automatique d'un APK debug via GitHub Actions.
 
-## Lancer
+## Récupérer l'APK
+1. Ouvrir l'onglet **Actions** du dépôt GitHub.
+2. Ouvrir le workflow **Build VoxLab Android APK**.
+3. Sélectionner la dernière exécution réussie.
+4. Télécharger l'artefact **VoxLab-Android-APK**.
+5. Extraire l'archive ZIP : elle contient `app-debug.apk`, installable sur Android.
+
+Le workflow se lance automatiquement après un push sur `main`, ou manuellement depuis l'onglet Actions.
+
+## Lancer le serveur de développement
 ```bash
 npm install
 npm start
 ```
-Ouvrir http://localhost:3000.
 
-## État technique
-Cette version est une base d'interface. La séparation IA des voix, la reconnaissance des locuteurs, la détection des noms, la transcription et traduction automatiques, la synchronisation des sous-titres, la sauvegarde et l'export ne sont pas encore connectés. Ne pas présenter ces fonctions comme opérationnelles avant intégration et tests.
+## Limites fonctionnelles actuelles
+L'APK embarque pour l'instant l'interface et l'aperçu vidéo local. La séparation IA des voix, l'identification automatique des personnages, la transcription et traduction automatiques, la préservation intelligente des effets sonores, le mixage/export et les mini-jeux ne sont pas encore implémentés. Les choix de langues présents dans l'interface ne signifient pas qu'un moteur de traduction est déjà connecté.
 
-## Étapes suivantes
-1. Analyse média et détection de langue.
-2. Transcription horodatée et diarisation.
-3. Profils de personnages confirmés par l'utilisateur.
-4. Séparation vocale et traitement distinct des effets sonores.
-5. Traductions, sous-titres et timeline.
-6. Mixage et export.
-7. Mini-jeux avec extraits animés autorisés.
-
-Les vidéos de l'aperçu restent locales au navigateur.
+## Identité Android
+- Nom : VoxLab
+- Identifiant : `app.voxlab.studio`
+- Format produit par le workflow : APK debug (non signé pour publication Play Store).
